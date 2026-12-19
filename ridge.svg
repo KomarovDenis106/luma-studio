@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 200"><defs>
+<linearGradient id="sky" x2="0.8" y2=".6"><stop stop-color="#ffe4bc"/><stop offset="1" stop-color="#ffac84"/></linearGradient>
+<linearGradient id="land" x2="0.1" y2="1"><stop stop-color="#904451"/><stop offset="1" stop-color="#472941"/></linearGradient>
+<filter id="grain"><feTurbulence baseFrequency=".7" numOctaves="3" stitchTiles="stitch"/></filter></defs>
+<path fill="url(#sky)" d="M0 0H360V200H0z"/><circle fill="#fff3cd" cx="281" cy="73" r="44"/>
+<path fill="#ed886b" d="M60 200Q175 130 226 118T360 54V200"/>
+<path fill="#c65c52" d="M30 200C129 166 171 99 250 128S335 99 360 84V200"/>
+<path fill="url(#land)" d="M90 200C200 179 226 92 313 103L360 116V200"/>
+<path fill="#302436" d="M165 200C225 154 272 183 360 122V200"/>
+<path fill="#221d28" d="M0 171C82 137 130 187 198 180S280 160 360 197V200H0"/>
+<path filter="url(#grain)" opacity=".21" d="M0 0H360V200H0z"/>
+<path d="M207 58q7 -2 9 2q2 -6 9 -7M228 46q4 0 6 2q1 -4 5 -4" fill="none" stroke="#573443" stroke-linecap="round"/></svg>
