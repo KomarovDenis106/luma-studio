@@ -1,4 +1,4 @@
-const files=["icon-1024.png","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest","mark.svg","NOTICE.txt","portrait.bin","ridge.svg","assets/faces.worker-CFjIOBu-.js","assets/index-B5w8-uWf.css","assets/index-B_H5DRsP.js","assets/pixels.worker-kBf6WuIp.js"],build="cfbc695c80779567";
+const files=["icon-1024.png","icon-180.png","icon-192.png","icon-512.png","index.html","manifest.webmanifest","mark.svg","NOTICE.txt","portrait.bin","ridge.svg","assets/analyze.worker-DSpE1mbN.js","assets/index-C9SCbKX6.js","assets/index-D4CIBYfo.css","assets/pixels.worker-tU8gLRK7.js","vision/tfjs-backend-wasm-simd.wasm","vision/tfjs-backend-wasm.wasm","vision/detect/group1-shard1of1.bin","vision/detect/model.json","vision/mesh/group1-shard1of1.bin","vision/mesh/model.json","vision/person/group1-shard1of1.bin","vision/person/model.json","vision/pose/group1-shard1of2.bin","vision/pose/group1-shard2of2.bin","vision/pose/model.json"],build="82c18c67a53f070a";
 const root = self.registration.scope,
   prefix = "studio:" + root + ":",
   key = prefix + build;
